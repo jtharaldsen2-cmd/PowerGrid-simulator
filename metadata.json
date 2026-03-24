@@ -1,0 +1,5 @@
+{
+  "name": "VoltFlow 3D: Electric Supply Explorer",
+  "description": "An interactive 3D visualization of the electric power supply chain, from generation to distribution, featuring voltage levels and real-time flow animations.",
+  "requestFramePermissions": []
+}
